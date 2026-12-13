@@ -123,3 +123,4 @@ Yes. You can select several folders on the computer side and drop them into the 
 Elektron Transfer is a product of Elektron Music Machines. Elektron, Digitakt, Digitone, Analog Rytm, and related names are trademarks of their respective owner. This page describes the Windows application and its file transfer behavior.
 
 <!-- m:174addec62 -->
+
